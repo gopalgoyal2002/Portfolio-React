@@ -1,0 +1,223 @@
+.projects-section {
+  padding: 0 20px 80px 20px;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+.section-title {
+  text-align: center;
+  color: #2c3e50;
+  font-size: 2.8em;
+  font-weight: 700;
+  margin-bottom: 60px;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+}
+
+.project {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 35px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.project-div {
+    background: white;
+    border-radius: 20px;
+    padding: 35px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+    border: 1px solid rgba(0, 123, 255, 0.1);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    height: auto;
+    min-height: 400px;
+    display: flex;
+    flex-direction: column;
+}
+
+.project-div::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #007bff, #0056b3);
+}
+
+.project-div:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+}
+
+.project-header {
+    margin-bottom: 25px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #f8f9fa;
+}
+
+.project-title {
+    font-size: 1.4em;
+    font-weight: 700;
+    color: #2c3e50;
+    margin: 0;
+    text-align: left;
+    line-height: 1.3;
+}
+
+.project-description {
+    flex: 1;
+    margin-bottom: 30px;
+}
+
+.project-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.project-item {
+    position: relative;
+    padding: 10px 0 10px 25px;
+    margin-bottom: 12px;
+    color: #495057;
+    font-size: 1em;
+    line-height: 1.6;
+    border-left: 2px solid #e9ecef;
+    transition: all 0.3s ease;
+}
+
+.project-item::before {
+    content: '•';
+    position: absolute;
+    left: 0;
+    top: 10px;
+    color: #007bff;
+    font-weight: bold;
+    font-size: 1.2em;
+}
+
+.project-item:hover {
+    border-left-color: #007bff;
+    padding-left: 30px;
+    color: #2c3e50;
+}
+
+.project-item:last-child {
+    margin-bottom: 0;
+}
+
+.projects-link {
+    display: flex;
+    gap: 18px;
+    margin-top: auto;
+    padding-top: 25px;
+    border-top: 1px solid #f8f9fa;
+}
+
+.project-link {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 20px;
+    background: #f8f9fa;
+    color: #495057;
+    text-decoration: none;
+    border-radius: 25px;
+    font-size: 0.9em;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    border: 1px solid transparent;
+}
+
+.project-link:hover {
+    background: #007bff;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(0, 123, 255, 0.3);
+}
+
+.project-icon {
+    font-size: 20px !important;
+}
+
+/* Responsive design */
+@media screen and (max-width: 768px) {
+    .projects-section {
+        padding: 60px 15px;
+    }
+    
+    .section-title {
+        font-size: 2.2em;
+        margin-bottom: 40px;
+    }
+    
+    .project {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        padding: 0 15px;
+    }
+    
+    .project-div {
+        padding: 30px 25px;
+        min-height: 350px;
+    }
+    
+    .project-title {
+        font-size: 1.3em;
+    }
+    
+    .project-item {
+        font-size: 0.95em;
+        padding: 8px 0 8px 22px;
+        margin-bottom: 10px;
+    }
+    
+    .projects-link {
+        gap: 15px;
+        padding-top: 20px;
+    }
+    
+    .project-link {
+        padding: 10px 18px;
+        font-size: 0.85em;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .projects-section {
+        padding: 50px 15px;
+    }
+    
+    .section-title {
+        font-size: 2em;
+        margin-bottom: 30px;
+    }
+    
+    .project-div {
+        padding: 25px 20px;
+        min-height: 320px;
+    }
+    
+    .project-title {
+        font-size: 1.2em;
+    }
+    
+    .project-item {
+        font-size: 0.9em;
+        padding: 6px 0 6px 20px;
+        margin-bottom: 8px;
+    }
+    
+    .projects-link {
+        flex-direction: column;
+        gap: 12px;
+        padding-top: 20px;
+    }
+    
+    .project-link {
+        justify-content: center;
+        padding: 10px 16px;
+    }
+}

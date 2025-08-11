@@ -1,0 +1,141 @@
+.whatido-main {
+  padding: 80px 20px 0 20px;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  text-align: center;
+}
+
+.whatido-text h1 {
+  font-size: 2.8em;
+  color: #2c3e50;
+  margin-bottom: 35px;
+  font-weight: 700;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+}
+
+.whatido-text p {
+  font-size: 1.3em;
+  color: #34495e;
+  max-width: 800px;
+  margin: 0 auto 50px;
+  line-height: 1.6;
+  font-weight: 400;
+}
+
+.freelancing-section {
+  background: white;
+  border-radius: 20px;
+  padding: 50px;
+  margin: 50px auto;
+  max-width: 900px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+}
+
+.freelancing-section h2 {
+  font-size: 2.2em;
+  color: #2c3e50;
+  margin-bottom: 35px;
+  font-weight: 600;
+}
+
+.freelancing-stats {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  margin-bottom: 35px;
+}
+
+.stat-card {
+  text-align: center;
+  padding: 25px;
+  margin: 15px;
+  min-width: 120px;
+}
+
+.stat-number {
+  font-size: 2.5em;
+  font-weight: 700;
+  color: #007bff;
+  margin-bottom: 12px;
+}
+
+.stat-label {
+  font-size: 1.1em;
+  color: #7f8c8d;
+  font-weight: 500;
+}
+
+.freelancing-desc {
+  font-size: 1.1em;
+  color: #34495e;
+  line-height: 1.6;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+  .whatido-main {
+    padding: 60px 15px;
+  }
+  
+  .whatido-text h1 {
+    font-size: 2.2em;
+    margin-bottom: 25px;
+  }
+  
+  .whatido-text p {
+    font-size: 1.1em;
+    margin-bottom: 40px;
+  }
+  
+  .freelancing-section {
+    padding: 35px 20px;
+    margin: 35px 20px;
+  }
+  
+  .freelancing-section h2 {
+    font-size: 1.8em;
+    margin-bottom: 25px;
+  }
+  
+  .freelancing-stats {
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 25px;
+  }
+  
+  .stat-card {
+    margin: 10px 0;
+    padding: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .whatido-main {
+    padding: 50px 15px;
+  }
+  
+  .whatido-text h1 {
+    font-size: 2em;
+    margin-bottom: 20px;
+  }
+  
+  .whatido-text p {
+    font-size: 1em;
+    margin-bottom: 30px;
+  }
+  
+  .freelancing-section {
+    padding: 30px 15px;
+    margin: 25px 15px;
+  }
+  
+  .freelancing-section h2 {
+    font-size: 1.6em;
+    margin-bottom: 20px;
+  }
+  
+  .stat-card {
+    padding: 15px;
+    margin: 8px 0;
+  }
+}

@@ -1,0 +1,225 @@
+.experience-section {
+  padding: 0 20px 80px 20px;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+.section-title {
+  text-align: center;
+  color: #2c3e50;
+  font-size: 2.8em;
+  font-weight: 700;
+  margin-bottom: 60px;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+}
+
+.Experience {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.Experience-card {
+    background: white;
+    width: 100%;
+    max-width: 800px;
+    margin: 25px 0;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    border: 1px solid #e9ecef;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.Experience-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+}
+
+.Experience-card-header {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 35px;
+    padding-bottom: 25px;
+    border-bottom: 1px solid #e9ecef;
+}
+
+.company-info {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex: 1;
+}
+
+.company-name {
+    font-size: 1.5em;
+    color: #2c3e50;
+    text-decoration: none;
+    font-weight: 700;
+    transition: color 0.3s ease;
+}
+
+.company-name:hover {
+    color: #007bff;
+}
+
+.designation {
+    font-size: 1.1em;
+    color: #6c757d;
+    font-weight: 500;
+}
+
+.time-period {
+    font-size: 1em;
+    color: #6c757d;
+    font-weight: 500;
+    white-space: nowrap;
+    margin-left: 25px;
+}
+
+.Experience-card-description {
+    margin-top: 25px;
+}
+
+.experience-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.experience-item {
+    margin-bottom: 10px;
+    line-height: 1.6;
+    position: relative;
+    padding-left: 20px;
+}
+
+/* All items get standard bullet point */
+.experience-item::before {
+    content: '•';
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: #495057;
+    font-weight: bold;
+    font-size: 1.2em;
+}
+
+/* Project headers - bold but no special styling */
+.experience-item.project-header {
+    font-size: 1.2em;
+    font-weight: 600;
+    color: #2c3e50;
+    margin: 25px 0 10px 0;
+}
+
+.experience-item.project-header:first-child {
+    margin-top: 0;
+}
+
+/* Bullet points - standard styling */
+.experience-item.bullet-point {
+    font-size: 1em;
+    color: #495057;
+    margin-bottom: 8px;
+}
+
+.experience-item:last-child {
+    margin-bottom: 0;
+}
+
+/* Responsive design */
+@media screen and (max-width: 768px) {
+    .experience-section {
+        padding: 60px 15px;
+    }
+    
+    .section-title {
+        font-size: 2.2em;
+        margin-bottom: 40px;
+    }
+    
+    .Experience-card {
+        padding: 30px 25px;
+        margin: 20px 0;
+    }
+    
+    .Experience-card-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+        margin-bottom: 25px;
+        padding-bottom: 20px;
+    }
+    
+    .time-period {
+        margin-left: 0;
+        align-self: flex-start;
+    }
+    
+    .company-name {
+        font-size: 1.4em;
+    }
+    
+    .designation {
+        font-size: 1em;
+    }
+    
+    .experience-item.project-header {
+        font-size: 1.1em;
+        margin: 20px 0 8px 0;
+    }
+    
+    .experience-item.bullet-point {
+        font-size: 0.95em;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .experience-section {
+        padding: 50px 15px;
+    }
+    
+    .section-title {
+        font-size: 2em;
+        margin-bottom: 30px;
+    }
+    
+    .Experience {
+        padding: 0 15px;
+    }
+    
+    .Experience-card {
+        padding: 25px 20px;
+        margin: 15px 0;
+    }
+    
+    .company-name {
+        font-size: 1.3em;
+    }
+    
+    .designation {
+        font-size: 0.95em;
+    }
+    
+    .time-period {
+        font-size: 0.9em;
+    }
+    
+    .experience-item.project-header {
+        font-size: 1em;
+        margin: 18px 0 6px 0;
+    }
+    
+    .experience-item.bullet-point {
+        font-size: 0.9em;
+    }
+}

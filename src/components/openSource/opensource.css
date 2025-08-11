@@ -1,0 +1,278 @@
+.opensource-section {
+  padding: 0 20px 80px 20px;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+  
+  .section-title {
+    text-align: center;
+    color: #2c3e50;
+    font-size: 2.8em;
+    font-weight: 700;
+    margin-bottom: 60px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+  }
+  
+  .opensource-content {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+  }
+  
+  .contribution-card {
+    background: white;
+    border-radius: 20px;
+    padding: 35px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+    border: 1px solid rgba(0, 123, 255, 0.1);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .contribution-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #007bff, #0056b3);
+  }
+  
+  .contribution-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+  }
+  
+  .contribution-header {
+    margin-bottom: 25px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #f8f9fa;
+  }
+  
+  .org-info {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+  
+  .org-logo {
+    width: 80px;
+    height: 80px;
+    border-radius: 15px;
+    object-fit: cover;
+    border: 2px solid #e9ecef;
+    transition: all 0.3s ease;
+  }
+  
+  .org-logo:hover {
+    transform: scale(1.05);
+    border-color: #007bff;
+  }
+  
+  .org-details {
+    flex: 1;
+  }
+  
+  .org-name {
+    font-size: 1.6em;
+    font-weight: 700;
+    color: #2c3e50;
+    margin: 0 0 10px 0;
+  }
+  
+  .org-link {
+    display: inline-block;
+    padding: 8px 16px;
+    background: #f8f9fa;
+    color: #007bff;
+    text-decoration: none;
+    border-radius: 20px;
+    font-size: 0.9em;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    border: 1px solid transparent;
+  }
+  
+  .org-link:hover {
+    background: #007bff;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(0, 123, 255, 0.3);
+  }
+  
+  .contribution-details {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+  }
+  
+  .contribution-text {
+    flex: 1;
+  }
+  
+  .contribution-heading {
+    font-size: 1.2em;
+    font-weight: 600;
+    color: #34495e;
+    margin: 0 0 20px 0;
+    line-height: 1.4;
+  }
+  
+  .contribution-links {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+  
+  .repo-link, .github-link {
+    display: inline-block;
+    padding: 10px 18px;
+    background: #f8f9fa;
+    color: #495057;
+    text-decoration: none;
+    border-radius: 25px;
+    font-size: 0.9em;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    border: 1px solid transparent;
+  }
+  
+  .repo-link:hover, .github-link:hover {
+    background: #007bff;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(0, 123, 255, 0.3);
+  }
+  
+  .contribution-stats {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    min-width: 120px;
+  }
+  
+  .stat-item {
+    text-align: center;
+    padding: 15px;
+    background: #f8f9fa;
+    border-radius: 15px;
+    border: 1px solid #e9ecef;
+  }
+  
+  .stat-number {
+    display: block;
+    font-size: 1.8em;
+    font-weight: 700;
+    margin-bottom: 5px;
+  }
+  
+  .stat-number.positive {
+    color: #28a745;
+  }
+  
+  .stat-number.negative {
+    color: #dc3545;
+  }
+  
+  .stat-label {
+    font-size: 0.9em;
+    color: #6c757d;
+    font-weight: 500;
+  }
+  
+  /* Responsive design */
+  @media screen and (max-width: 768px) {
+    .opensource-section {
+      padding: 60px 15px;
+    }
+    
+    .section-title {
+      font-size: 2.2em;
+      margin-bottom: 40px;
+    }
+    
+    .contribution-card {
+      padding: 25px 20px;
+    }
+    
+    .org-info {
+      flex-direction: column;
+      text-align: center;
+      gap: 15px;
+    }
+    
+    .org-logo {
+      width: 70px;
+      height: 70px;
+    }
+    
+    .org-name {
+      font-size: 1.4em;
+    }
+    
+    .contribution-details {
+      flex-direction: column;
+      gap: 20px;
+    }
+    
+    .contribution-stats {
+      flex-direction: row;
+      justify-content: center;
+      min-width: auto;
+    }
+    
+    .stat-item {
+      flex: 1;
+      max-width: 120px;
+    }
+  }
+  
+  @media screen and (max-width: 480px) {
+    .opensource-section {
+      padding: 50px 15px;
+    }
+    
+    .section-title {
+      font-size: 2em;
+      margin-bottom: 30px;
+    }
+    
+    .contribution-card {
+      padding: 20px 15px;
+    }
+    
+    .org-logo {
+      width: 60px;
+      height: 60px;
+    }
+    
+    .org-name {
+      font-size: 1.3em;
+    }
+    
+    .contribution-heading {
+      font-size: 1.1em;
+      margin-bottom: 15px;
+    }
+    
+    .contribution-links {
+      gap: 10px;
+    }
+    
+    .repo-link, .github-link {
+      padding: 8px 14px;
+      font-size: 0.85em;
+    }
+    
+    .stat-item {
+      padding: 12px;
+    }
+    
+    .stat-number {
+      font-size: 1.5em;
+    }
+  }
