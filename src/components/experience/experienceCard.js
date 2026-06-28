@@ -1,31 +1,31 @@
-import React from 'react'
-import './experience.css'
-import Zoom from 'react-reveal/Zoom';
+import React from "react";
+import "./experience.css";
+
 export default function ExperienceCard(props) {
   return (
-    <>
-    <div className='Experience-card'>
-     <Zoom right cascade>
-        
-       <div className='Experience-card-header'>
-            <a href={props.link}  target="_blank"><strong>{props.componyName}</strong></a>
-            <span>{props.designation}</span>
-            <span>{props.time}</span>
-
-       </div>
-       <hr/>
-       <div className='Experience-card-description'>
-        <ul>
-            {
-                props.desc["description"].map((data,id)=>(
-                    <li><p>{data}</p></li>
-                ))
-            }
+    <div className="timeline-item">
+      <div className="timeline-marker" />
+      <div className="timeline-card">
+        <div className="timeline-card-head">
+          <div>
+            <a
+              href={props.link}
+              target="_blank"
+              rel="noreferrer"
+              className="timeline-company"
+            >
+              {props.componyName}
+            </a>
+            <p className="timeline-role">{props.designation}</p>
+          </div>
+          <span className="timeline-time">{props.time}</span>
+        </div>
+        <ul className="timeline-points">
+          {props.desc["description"].map((data, id) => (
+            <li key={id}>{data}</li>
+          ))}
         </ul>
-       </div>
-
-    </Zoom>
+      </div>
     </div>
-    </>
-  )
+  );
 }

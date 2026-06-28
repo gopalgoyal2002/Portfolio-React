@@ -7,10 +7,10 @@ export default function EducationPage() {
   return (
     <div>
       <Helmet>
-            <title>Gopal's Education details</title>
+            <title>Education — Gopal Goyal | IIT Bombay</title>
             <meta name='description'
-            content='Get Education information of Gopal Goyal.'/>
-            <meta name='keywords' content='about gopal, gopal contact, Gopal Projects, Gopal contact'/>
+            content='Education of Gopal Goyal — MSc in Physics from IIT Bombay (CGPA 7.56) and BSc in Physics from University of Rajasthan.'/>
+            <meta name='keywords' content='Gopal Goyal education, IIT Bombay, MSc Physics, University of Rajasthan'/>
         </Helmet>
       <Header/>
       <Education/>

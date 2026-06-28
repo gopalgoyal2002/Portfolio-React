@@ -1,25 +1,22 @@
 {
-  "short_name": "React App",
-  "name": "Create React App Sample",
+  "short_name": "Gopal Goyal",
+  "name": "Gopal Goyal — AI Engineer & Full-Stack Developer",
+  "description": "Portfolio of Gopal Goyal — Founding Engineer at HiRobin, AI & Full-Stack Engineer.",
   "icons": [
     {
-      "src": "favicon.ico",
+      "src": "f.ico",
       "sizes": "64x64 32x32 24x24 16x16",
       "type": "image/x-icon"
     },
     {
-      "src": "logo192.png",
+      "src": "profile.png",
       "type": "image/png",
-      "sizes": "192x192"
-    },
-    {
-      "src": "logo512.png",
-      "type": "image/png",
-      "sizes": "512x512"
+      "sizes": "478x498"
     }
   ],
-  "start_url": ".",
+  "start_url": "/",
+  "scope": "/",
   "display": "standalone",
-  "theme_color": "#000000",
-  "background_color": "#ffffff"
+  "theme_color": "#008CBA",
+  "background_color": "#ECF9FE"
 }

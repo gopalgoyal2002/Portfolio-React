@@ -8,10 +8,10 @@ export default function OpenSource() {
   return (
     <div  >
       <Helmet>
-            <title>Gopal's Open Source details</title>
+            <title>Open Source — Gopal Goyal</title>
             <meta name='description'
-            content='Get Open Source information of Gopal Goyal.'/>
-            <meta name='keywords' content='about gopal, gopal contact, Gopal Projects, Gopal contact'/>
+            content='Open source contributions by Gopal Goyal, including the Golem Networks golem-js preview program.'/>
+            <meta name='keywords' content='Gopal Goyal open source, Golem Networks, golem-js, contributions'/>
         </Helmet>
       <Header/>
       <OpenSourceComponent/>

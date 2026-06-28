@@ -7,10 +7,10 @@ export default function Skills() {
   return (
     <>
     <Helmet>
-            <title>Gopal's Skills details</title>
+            <title>Skills — Gopal Goyal | AI, Cloud & Full-Stack</title>
             <meta name='description'
-            content='Get Skills information of Gopal Goyal.'/>
-            <meta name='keywords' content='about gopal, gopal contact, Gopal Projects, Gopal contact, gopal skills'/>
+            content='Skills of Gopal Goyal — Python, C++, JavaScript, ReactJS, Node.js, FastAPI, AWS, LLMs, NLP, and databases like SQL, MongoDB, and Pinecone.'/>
+            <meta name='keywords' content='Gopal Goyal skills, Python, ReactJS, FastAPI, AWS, LLMs, NLP, MongoDB, Pinecone'/>
         </Helmet>
     <Header/>
         <SkillsComponent/>

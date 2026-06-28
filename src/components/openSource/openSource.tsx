@@ -1,65 +1,40 @@
 import React from "react";
 import "./opensource.css";
 import { openSourceData } from "../../data";
-// import Fade from "react-reveal/Fade";
 
 export default function OpenSourceComponent() {
-    const Fade = require('react-reveal/Fade');
   return (
-    <div className="opensource">
-      <h1>Open Source Contributions</h1>
-      <h1>Contributed Organizations</h1>
-      {openSourceData["openSourceData"].map((data, index) => (
-        <Fade bottom>
-        <div className="skills">
-          <a href={data.weblink} target="_blank">
-            <div className="skills-div">
-              <div className="icons-div">
-                <div className="container">
-                  <img src={data.Path} alt="Avatar" className="image" />
-                  <div className="overlay">
-                    <div className="text">{data.componyName}</div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </a>
-        </div>
-        </Fade>
-      ))}
+    <section className="section" id="opensource">
+      <div className="section-inner">
+        <h2 className="section-title">Open Source</h2>
+        <span className="section-title-accent" />
+        <p className="section-subtitle">
+          Contributions to projects and organizations in the open-source community.
+        </p>
 
-      <h1>Contributions</h1>
-      {openSourceData["openSourceData"].map((data, index) => (
-      <Fade bottom>
-
-        <div className="contributions">
-          <div className="contri">
-            <div className="contri-left">
-              <a href={data.repolink} className="repolink">
-                <span className="contri-heading">{data.heading}</span>
-              </a>
-              <p className="contri-repo">
-                Repository:{" "}
-                <a style={{ color: "green" }} href={data.repolink}>
-                  {data.repolink}
-                </a>
-              </p>
-              <p>
-                <span style={{ color: "green" }}>{data.add}+</span>
-                <span style={{ color: "red" }}> {data.subtract}-</span>
-              </p>
-            </div>
-            <div className="contri-right">
+        <div className="opensource-grid">
+          {openSourceData["openSourceData"].map((data, index) => (
+            <a
+              key={index}
+              href={data.repolink}
+              target="_blank"
+              rel="noreferrer"
+              className="opensource-card"
+            >
               <img
                 src={data.Path}
-                alt="golem networks"
-                className="image-contri"
+                alt={data.componyName}
+                className="opensource-logo"
               />
-            </div>
-          </div>
+              <div className="opensource-body">
+                <h3 className="opensource-org">{data.componyName}</h3>
+                <p className="opensource-heading">{data.heading}</p>
+                <span className="opensource-repo">View repository →</span>
+              </div>
+            </a>
+          ))}
         </div>
-          </Fade>
-      ))}
-    </div>
+      </div>
+    </section>
   );
 }

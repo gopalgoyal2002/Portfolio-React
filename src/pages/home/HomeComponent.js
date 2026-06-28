@@ -1,6 +1,7 @@
 import React, { Component } from "react";
 import Greeting from "../../components/greetings/greeting";
 import Header from "../../components/header/Header";
+import About from "../../components/about/about";
 import WhatIdo from "../../components/whatIDo/whatIdo";
 import Footer from "../../components/footer/footer"
 import Education from "../../components/education/education";
@@ -19,23 +20,15 @@ class Home extends Component {
       <div>
       <Header />
       <Greeting/>
+      <About/>
       <WhatIdo/>
-      <hr/>
       <ExperienceComponent/>
-      <hr/>
       <Project/>
-      <hr/>
       <OpenSourceComponent/>
-      <hr/>
-
       <SkillsComponent/>
-      <hr/>
-
       <Education/>
-      <hr/>
       <ContactComponent/>
       <Footer/>
-      
       </div>
     );
   }

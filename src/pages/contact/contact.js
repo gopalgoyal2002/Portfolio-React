@@ -8,10 +8,10 @@ export default function Contact() {
   return (
     <>
     <Helmet>
-            <title>Gopal's Contact</title>
+            <title>Contact — Gopal Goyal</title>
             <meta name='description'
-            content='Get contact information Gopal Goyal.'/>
-            <meta name='keywords' content='about gopal, gopal contact, Gopal Projects, Gopal contact'/>
+            content='Get in touch with Gopal Goyal — AI & Full-Stack Engineer. Reach out via email, LinkedIn, or GitHub.'/>
+            <meta name='keywords' content='contact Gopal Goyal, Gopal Goyal email, Gopal Goyal LinkedIn'/>
           </Helmet>
     <Header/>
     <ContactComponent/>

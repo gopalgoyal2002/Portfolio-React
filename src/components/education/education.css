@@ -1,77 +1,81 @@
-.main-educations{
-  width: 100%;
-  margin-top: 20px;
+.edu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  gap: 24px;
+  margin-top: 36px;
+}
+
+.edu-card {
   display: flex;
-  flex-direction: row;
   align-items: center;
-  justify-content: center;
+  gap: 18px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 22px 24px;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+.edu-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow);
+}
+
+.edu-logo {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  padding: 6px;
+  background: #fff;
+  flex-shrink: 0;
+}
+
+.edu-name {
+  font-size: 1.02rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+.edu-detail {
+  margin: 0 0 6px;
+  color: var(--text-soft);
+  font-size: 0.95rem;
+}
+.edu-time {
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--muted);
+  background: var(--bg-soft);
+  border: 1px solid var(--border);
+  padding: 3px 11px;
+  border-radius: 999px;
+}
+
+.edu-links-title {
+  text-align: center;
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin: 48px 0 18px;
+}
+.edu-links {
+  display: flex;
   flex-wrap: wrap;
-}
-.education{
-    display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
-    /* margin-left: 20px; */
-    justify-content: space-between;
-    padding: 20px;
-    
-}
-.education img{
-    border-radius: 50%;
-    
-}
-
-img {
-    border: 1px solid #ddd;
-    border-radius: 4px;
-    padding: 5px;
-    width: 150px;
-    height: 150px;
-
-  }
-  
-img:hover {
-    box-shadow: 0 0 2px 1px rgba(0, 140, 186, 0.5);
- }
-
-.education-names{
- margin-left: 20px;
-}
-/* .iconify{
-  text-decoration: none;
-} */
-/* .iconify:hover{
-  text-un
-} */
-.portfolio{
-  margin-bottom: 20px;
-}
-.iconify {
-  display: inline-block;
-  position: relative;
-  color: #0087ca;
-}
-
-.iconify:hover:after {
-  transform: scaleX(1);
-  transform-origin: bottom left;
-}
-.iconify:after {
-  content: '';
-  position: absolute;
-  width: 100%;
-  transform: scaleX(0);
-  height: 2px;
-  bottom: 0;
-  left: 0;
-  background-color: #0087ca;
-  transform-origin: bottom right;
-  transition: transform 0.25s ease-out;
-}
-
-.portfolio-main{
-  display: flex;
-  flex-direction: column;
-  align-items: center;
   justify-content: center;
+  gap: 12px;
+}
+.edu-link {
+  font-weight: 600;
+  font-size: 0.92rem;
+  color: var(--text-soft);
+  background: #fff;
+  border: 1px solid var(--border);
+  padding: 9px 18px;
+  border-radius: 999px;
+  transition: color 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+}
+.edu-link:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+  transform: translateY(-2px);
 }

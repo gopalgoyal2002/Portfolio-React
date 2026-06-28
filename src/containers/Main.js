@@ -19,10 +19,16 @@ export default class Main extends Component {
         <div>
           <BrowserRouter>
           <Helmet>
-            <title>Gopal's Portfolio</title>
+            <html lang="en" />
+            <title>Gopal Goyal — AI Engineer & Full-Stack Developer</title>
             <meta name='description'
-            content='Get Info about Gopal Goyal.'/>
-            <meta name='keywords' content='about gopal, gopal open source contributions, Gopal Projects, Gopal contact'/>
+            content='Gopal Goyal — Founding Engineer at HiRobin and AI & Full-Stack Engineer specialising in AI voice agents, agentic RAG systems, LLMs, and scalable cloud backends on AWS. IIT Bombay alumnus.'/>
+            <meta name='keywords' content='Gopal Goyal, AI Engineer, Full-Stack Developer, Founding Engineer, HiRobin, Agentic RAG, AI Voice Agents, LLM, OpenAI, FastAPI, ReactJS, Node.js, AWS, IIT Bombay'/>
+            <link rel="canonical" href="https://gopalgoyal.in/" />
+            <meta property="og:title" content="Gopal Goyal — AI Engineer & Full-Stack Developer" />
+            <meta property="og:description" content="Founding Engineer at HiRobin. AI & Full-Stack Engineer building AI voice agents, agentic RAG systems, and scalable cloud backends." />
+            <meta property="og:image" content="https://gopalgoyal.in/profile.jpg" />
+            <meta property="og:url" content="https://gopalgoyal.in/" />
           </Helmet>
          <Routes>
         <Route path="/" element={ <Home/> } />

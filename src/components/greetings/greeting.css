@@ -1,56 +1,113 @@
-.greeting-main{
-    background-color: #ECF9FE;
-    display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
-    align-items: center;
+.hero {
+  padding: 72px 24px 56px;
+  background:
+    radial-gradient(900px 400px at 80% -10%, var(--accent-soft), transparent 60%),
+    var(--bg);
+}
+
+.hero-inner {
+  max-width: var(--maxw);
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 56px;
+}
+
+.hero-text {
+  flex: 1 1 520px;
+}
+
+.hero-eyebrow {
+  display: inline-block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--accent);
+  background: var(--accent-soft);
+  padding: 6px 14px;
+  border-radius: 999px;
+  margin-bottom: 18px;
+}
+
+.hero-name {
+  font-size: 3.2rem;
+  font-weight: 800;
+  margin: 0;
+}
+
+.hero-role {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--text-soft);
+  margin: 6px 0 18px;
+}
+
+.hero-bio {
+  font-size: 1.08rem;
+  color: var(--muted);
+  max-width: 540px;
+  margin: 0 0 28px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 26px;
+}
+
+.hero-socials {
+  display: flex;
+  gap: 14px;
+}
+.hero-socials a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  color: var(--text-soft);
+  background: #fff;
+  transition: transform 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+.hero-socials a:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+  transform: translateY(-2px);
+}
+
+.hero-photo {
+  flex: 0 0 auto;
+}
+.hero-photo img {
+  width: 300px;
+  height: 360px;
+  object-fit: cover;
+  border-radius: 20px;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-lg);
+}
+
+@media (max-width: 900px) {
+  .hero-inner {
+    flex-direction: column-reverse;
+    text-align: center;
+    gap: 32px;
+  }
+  .hero-bio {
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .hero-actions,
+  .hero-socials {
     justify-content: center;
-    
+  }
 }
-.main-first{
-margin-bottom: 30px;
-display: inline-block;
-/* width: 50%; */
 
-}
-.main-second{
-    display: inline-block;
-    /* width: 50%; */
-margin-bottom: 30px;
-
-}
-.myimage{
-        border-radius: 50%;
-        border: 1px solid #ddd;
-        /* border-radius: 4px; */
-        padding: 5px;
-        width: 300px;
-        height: 370px;
-}
-.myimage:hover {
-    box-shadow: 0 0 2px 1px rgba(0, 140, 186, 0.5);
-}
-.aboutme{
-    display: flex;
-    flex-direction: column;
-    margin-right: 30px;
-    align-items: center;
-    padding: 5px;
-}
-.myname{
-    font-size: 2.6em;
-    font-weight: 700;
-}
-.aboutme-text{
-    font-size: 1.3em;
-    display: block;
-   max-width: 600px;
-   text-align: center;
-
-   /* font-family:"Agustina Regular"; */
-}
-.resume-btn{
-    background-color: black;
-    color: black;
-    border-color: black;
+@media (max-width: 560px) {
+  .hero-name { font-size: 2.4rem; }
+  .hero-role { font-size: 1.2rem; }
+  .hero-photo img { width: 240px; height: 290px; }
 }

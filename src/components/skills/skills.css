@@ -1,67 +1,42 @@
-.skills{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    margin-bottom: 20px;
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  gap: 22px;
 }
-.skills-div{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    width: 80vw;
+
+.skill-group {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 22px 24px;
+  box-shadow: var(--shadow-sm);
 }
-.web_skills_p{
-    text-align: center;
-    font-size: 1.2em;
-    font-weight: 200;
+
+.skill-group-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin-bottom: 14px;
+  color: var(--text);
 }
-.icons-div{
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    justify-content: center;
-    flex-wrap: wrap;
+
+.skill-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
 }
-.container {
-    position: relative;
-   
-  }
-  
-  .image {
-    display: block;
-    margin: 7px;
-    height: 120px;
-    width: 120px;
-  }
-  
-.overlay {
-    position: absolute;
-    top: 0;
-    bottom: 0;
-    left: 0;
-    right: 0;
-    height: 100%;
-    width: 100%;
-    opacity: 0;
-    transition: .5s ease;
-    background-color: #008CBA;
-  }
-  
-.container:hover .overlay {
-    opacity: 1;
-  }
-  
-.text {
-    color: black;
-    font-size: 1.2em;
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    -webkit-transform: translate(-50%, -50%);
-    -ms-transform: translate(-50%, -50%);
-    transform: translate(-50%, -50%);
-    text-align: center;
-  }
- 
+
+.skill-chip {
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--text-soft);
+  background: var(--bg-soft);
+  border: 1px solid var(--border);
+  padding: 6px 13px;
+  border-radius: 999px;
+  transition: color 0.15s ease, background 0.15s ease, border-color 0.15s ease;
+}
+.skill-chip:hover {
+  color: var(--accent);
+  background: var(--accent-soft);
+  border-color: #dbeafe;
+}

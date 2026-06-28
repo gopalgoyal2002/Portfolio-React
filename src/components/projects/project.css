@@ -1,47 +1,63 @@
-.project{
-    display: flex;
-    flex-wrap: wrap;
-    padding: 20px;
-    /* align-items: center; */
-    justify-content:space-evenly;
-}
-.project-div{  
-    width: 350px;
-    height: 350px;
-    background-color:#A6E1FA;
-    border: 1px solid rgb(128, 144, 160);
-    margin-left: 5px;
-    margin-bottom: 10px;
-    margin-top: 5px;
-    box-shadow: 10px 10px 5px lightblue;
-    border-radius: 5px;
-
-}
-.project-div p{
-    font-family:serif;
-    text-align: center;
-}
-.projects-link{
-    /* position: relative;
-    top: 65px; */
-    margin-left: 20px;
-}
-.projects-link a{
-    margin: 5px;
-}
-.projects-link a:hover{
-    box-shadow: 3px lightblue;
-
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+  gap: 24px;
 }
 
-.project-desciption{
-    height: 60%;
-    font-family:serif;
+.project-card {
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 24px;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
 }
-/* 
-@media  screen and (max-width: 1375px) {
-    .projects-link{
-        position: relative;
-        top: 90px;
-    }
-} */
+.project-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow);
+  border-color: #dbeafe;
+}
+
+.project-title {
+  font-size: 1.18rem;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.project-desc {
+  margin: 0 0 18px;
+  padding-left: 18px;
+  flex: 1;
+}
+.project-desc li {
+  color: var(--text-soft);
+  font-size: 0.93rem;
+  margin-bottom: 7px;
+}
+
+.project-links {
+  display: flex;
+  gap: 12px;
+  border-top: 1px solid var(--border);
+  padding-top: 16px;
+}
+.project-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-soft);
+  transition: color 0.15s ease;
+}
+.project-links a:hover {
+  color: var(--accent);
+}
+
+@media (max-width: 560px) {
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+}

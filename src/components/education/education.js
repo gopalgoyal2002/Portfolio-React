@@ -2,70 +2,60 @@ import React from "react";
 import "./education.css";
 import IITLOGO from "../../assests/images/iitb.png";
 import SSjainLOGO from "../../assests/images/ssjain.jpg";
-import Zoom from "react-reveal/Zoom";
 import { competitiveSites } from "../../data";
-import Spin from 'react-reveal/Spin';
+
+const schools = [
+  {
+    logo: IITLOGO,
+    alt: "IIT Bombay",
+    name: "Indian Institute of Technology Bombay (IIT Bombay)",
+    detail: "MSc in Physics · CGPA 7.56",
+    time: "2021 – 2023",
+  },
+  {
+    logo: SSjainLOGO,
+    alt: "University of Rajasthan",
+    name: "S. S. Jain Subodh College, University of Rajasthan",
+    detail: "BSc in Physics (Honours) · 80%",
+    time: "2018 – 2021",
+  },
+];
 
 export default function Education() {
   return (
-    <div style={{marginTop:"40px"}}>
-      <h2 style={{ textAlign: "center" }}>
-        <strong>Education</strong>
-      </h2>
-      <div className="main-educations">
-        <div className="education">
-          <Zoom left>
-            <img src={IITLOGO} alt="IIT BOMBAY" />
-          </Zoom>
-          <div className="education-names">
-            <h2>Indian Institute of Information Technology BOMBAY</h2>
-            <p>
-              Master's in Physics <strong> 2021 - 2023</strong>
-            </p>
-          </div>
-        </div>
-        <div className="education">
-          <Zoom left>
-            <img
-              src={SSjainLOGO}
-              alt="S. S. Jain Subodh College Jaipur (University of Rajasthan)"
-            />
-          </Zoom>
-          <div className="education-names">
-            <h2>S.S.Jain subodh college ,University Of Rajasthan</h2>
+    <section className="section" id="education">
+      <div className="section-inner">
+        <h2 className="section-title">Education</h2>
+        <span className="section-title-accent" />
 
-            <p>
-              Bsc in Physics Honors <strong>2018 - 2021</strong>
-            </p>
-          </div>
+        <div className="edu-grid">
+          {schools.map((s) => (
+            <div className="edu-card" key={s.name}>
+              <img className="edu-logo" src={s.logo} alt={s.alt} />
+              <div className="edu-body">
+                <h3 className="edu-name">{s.name}</h3>
+                <p className="edu-detail">{s.detail}</p>
+                <span className="edu-time">{s.time}</span>
+              </div>
+            </div>
+          ))}
         </div>
-      </div>
-      
-      <div className="portfolio">
-      <h1 style={{ textAlign: "center" }}>Portfolio Repository</h1>
-        <div className="portfolio-main">
+
+        <h3 className="edu-links-title">Find me online</h3>
+        <div className="edu-links">
           {competitiveSites["competitiveSites"].map((data, id) => (
-            <ul>
-                 <Spin>
-              <li>
             <a
+              key={id}
               href={data.profileLink}
               target="_blank"
               rel="noopener noreferrer"
+              className="edu-link"
             >
-              <span
-                className="iconify"
-                data-icon={data.siteName}
-                style={data.style}
-                data-inline="false"
-              >{data.siteName}</span>
+              {data.siteName}
             </a>
-            </li>
-            </Spin>
-            </ul>
           ))}
         </div>
       </div>
-    </div>
+    </section>
   );
 }

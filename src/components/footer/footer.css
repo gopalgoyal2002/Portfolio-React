@@ -1,7 +1,28 @@
-.mainfooter{
-    text-align: center;
-    position:relative;
-    bottom:0;
-    width:100%;
-   /* Height of the footer */
+.mainfooter {
+  text-align: center;
+  padding: 36px 24px;
+  border-top: 1px solid var(--border);
+  background: var(--bg);
+}
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 22px;
+  margin-bottom: 12px;
+}
+.footer-links a {
+  color: var(--text-soft);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.92rem;
+  transition: color 0.15s ease;
+}
+.footer-links a:hover {
+  color: var(--accent);
+}
+.mainfooter p {
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--muted);
 }

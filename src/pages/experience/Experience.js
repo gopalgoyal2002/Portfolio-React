@@ -7,10 +7,10 @@ export default function Experience() {
   return (
     <>
     <Helmet>
-            <title>Gopal's Experience details</title>
+            <title>Experience — Gopal Goyal | Founding Engineer @ HiRobin</title>
             <meta name='description'
-            content='Get Experience information of Gopal Goyal.'/>
-            <meta name='keywords' content='about gopal, gopal contact, Gopal Projects, Gopal contact'/>
+            content='Work experience of Gopal Goyal — Founding Engineer at HiRobin, Lead Software Developer at Zeon AI Labs, Graduate Engineer at ANZ, and NLP Intern at Aryma Labs.'/>
+            <meta name='keywords' content='Gopal Goyal experience, HiRobin Founding Engineer, Zeon AI Labs, ANZ, Aryma Labs, AI Engineer'/>
       </Helmet>
     <Header/>
     <ExperienceComponent/>

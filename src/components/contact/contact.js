@@ -2,87 +2,78 @@ import React from "react";
 import EmailIcon from "@mui/icons-material/Email";
 import GitHubIcon from "@mui/icons-material/GitHub";
 import LinkedInIcon from "@mui/icons-material/LinkedIn";
+import CallIcon from "@mui/icons-material/Call";
 import "./contact.css";
-import Fade from "react-reveal/Fade";
-import CallIcon from '@mui/icons-material/Call';
+
+const methods = [
+  {
+    icon: <EmailIcon />,
+    label: "Email",
+    value: "gopalgoyal612002@gmail.com",
+    href: "mailto:gopalgoyal612002@gmail.com",
+  },
+  {
+    icon: <CallIcon />,
+    label: "Phone",
+    value: "+91 96852 60286",
+    href: "tel:+919685260286",
+  },
+  {
+    icon: <LinkedInIcon />,
+    label: "LinkedIn",
+    value: "in/gopal-goyal",
+    href: "https://www.linkedin.com/in/gopal-goyal-863981175/",
+  },
+  {
+    icon: <GitHubIcon />,
+    label: "GitHub",
+    value: "gopalgoyal2002",
+    href: "https://github.com/gopalgoyal2002",
+  },
+];
 
 export default function ContactComponent() {
-  const Mailto = ({ email, subject, body, children }) => {
-    return (
-      <a
-        href={`mailto:${email}?subject=${
-          encodeURIComponent(subject) || ""
-        }&body=${encodeURIComponent(body) || ""}`}
-      >
-        {children}
-      </a>
-    );
-  };
-
   return (
-    <div className="contact">
-        <h1 style={{textAlign:"center"}}>Contact Me</h1>
-      <Fade left cascade>
-        <div className="contact-div">
+    <section className="section section--soft" id="contact">
+      <div className="section-inner">
+        <h2 className="section-title">Get in Touch</h2>
+        <span className="section-title-accent" />
+        <p className="section-subtitle">
+          Open to interesting AI and full-stack opportunities and collaborations.
+          The fastest way to reach me is email.
+        </p>
 
-        <div className="contact-links">
-           <CallIcon/>
-              <span
-                className="iconify"
-                data-inline="false"
-                style={{ color: "black" }}
+        <div className="contact-grid">
+          {methods.map((m) => {
+            const external = m.href.startsWith("http");
+            return (
+              <a
+                key={m.label}
+                href={m.href}
+                className="contact-card"
+                {...(external
+                  ? { target: "_blank", rel: "noreferrer" }
+                  : {})}
               >
-                +91 9685260286
-              </span>
-            
-          </div>
-
-          <div className="contact-links">
-            <EmailIcon style={{ fontSize: "50px" }} />
-            <Mailto
-              email="gopalgoyal612002@gmail.com"
-              subject=""
-              body="Hi Gopal Goyal"
-            >
-              <span
-                className="iconify"
-                data-inline="false"
-                style={{ color: "black" }}
-              >
-                Mail Me!
-              </span>
-            </Mailto>
-          </div>
-          <div className="contact-links">
-            <GitHubIcon style={{ fontSize: "50px" }} />
-            <a href="https://github.com/gopalgoyal2002" target="_blank">
-              <span
-                className="iconify"
-                data-inline="false"
-                style={{ color: "black" }}
-              >
-                GitHub
-              </span>
-            </a>
-          </div>
-          <div className="contact-links">
-            <LinkedInIcon style={{ fontSize: "50px" }} />
-            <a
-              href="https://www.linkedin.com/in/gopal-goyal-863981175/"
-              target="_blank"
-            >
-              <span
-                className="iconify"
-                data-inline="false"
-                style={{ color: "black" }}
-              >
-                LinkedIn
-              </span>
-            </a>
-          </div>
-          
+                <span className="contact-icon">{m.icon}</span>
+                <span className="contact-meta">
+                  <span className="contact-label">{m.label}</span>
+                  <span className="contact-value">{m.value}</span>
+                </span>
+              </a>
+            );
+          })}
         </div>
-      </Fade>
-    </div>
+
+        <div className="contact-cta">
+          <a
+            href="mailto:gopalgoyal612002@gmail.com?subject=Hello%20Gopal"
+            className="btn btn-primary"
+          >
+            <EmailIcon fontSize="small" /> Say hello
+          </a>
+        </div>
+      </div>
+    </section>
   );
 }

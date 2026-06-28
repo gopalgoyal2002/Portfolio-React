@@ -7,10 +7,10 @@ export default function Projects() {
   return (
     <>
     <Helmet>
-            <title>Gopal's Projects details</title>
+            <title>Projects — Gopal Goyal | AI & Full-Stack</title>
             <meta name='description'
-            content='Get Projects information of Gopal Goyal.'/>
-            <meta name='keywords' content='about gopal, gopal contact, Gopal Projects, Gopal contact'/>
+            content='Projects by Gopal Goyal — agentic RAG systems, NLP models, MERN web apps, and machine learning projects.'/>
+            <meta name='keywords' content='Gopal Goyal projects, Agentic RAG, NLP, MERN, machine learning, ReactJS, FastAPI'/>
         </Helmet>
       <Header/>
       <Project/>
